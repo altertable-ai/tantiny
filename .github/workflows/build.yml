@@ -9,7 +9,7 @@ on:
       - main
 
 env:
-  DEFAULT_RUBY: 3.4
+  DEFAULT_RUBY: '3.4'
 
 jobs:
   build:
@@ -18,9 +18,9 @@ jobs:
     strategy:
       matrix:
         ruby:
-          - 3.2
-          - 3.3
-          - 3.4
+          - '3.2'
+          - '3.3'
+          - '3.4'
           - '4.0'
           - '4.1'
 
